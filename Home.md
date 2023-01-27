@@ -81,6 +81,22 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ***
 
+## CS692 - Spring 2023 Deliverables
+
+1. [Watch Deliverable 5 Presentation Video]() 
+<br />1a. [View Deliverable 5 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 5 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Demo 1]()
+
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 5 Burndown Chart and Completed Tasks]()
+
+### Team Working Agreement
+
+[Team Working Agreement as PDF](https://github.com/htmw/Easyway/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/Easyway/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+
+***
 
 ## CS691 - Fall 2022 Deliverables
 
