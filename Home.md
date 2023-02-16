@@ -91,7 +91,9 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ## CS692 - Spring 2023 Deliverables
 
-### Sprint 5
+### Presentations (Sprint Reviews)
+
+#### Sprint 5
 
 1. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) 
 <br />1a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
