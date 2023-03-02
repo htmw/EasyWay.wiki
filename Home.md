@@ -101,13 +101,22 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />1c. [View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
 <br />1d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE)
 
+#### Sprint 6
+
+1. [Watch Deliverable 6 Presentation Video]() 
+<br />1a. [View Deliverable 6 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Demo 4]()
+
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
+2. [Sprint 6 Burndown Chart and Completed Tasks]()
 
 ### Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
+2. [Sprint 6 Retrospective]()
 
 ### Team Working Agreement
 
