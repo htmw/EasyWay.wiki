@@ -4,7 +4,7 @@
 
 ## Project Description
 
-[View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
+[View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.docx">Download Project Description as Word Document</a>
 
 ### Project Overview
 
