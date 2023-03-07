@@ -4,9 +4,22 @@
 
 ## Project Description
 
-The “EasyWay" web application aims to aggregate utility services such as beauty, electrical maintenance, home cleaning, pest control, etc. The application would enable the end-user to select their preferred service, book an appointment at a convenient time, pay the resultant charge, and give feedback. The primary criterion of the web application would facilitate easy calendar and time slot booking to book the services according to your time and availability. The application aims to be a one-stop shop that caters to all the utility needs of the end user. Our product promises easy booking and cancellation without extra changes and you can maintain your booked services in one place easily.
-
 [View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
+
+### Project Overview
+
+The "EasyWay" web application is a comprehensive platform designed to aggregate various utility services, including beauty, electrical maintenance, home cleaning, pest control, and more. The primary objective of the application is to provide a convenient and hassle-free experience to the end-user, enabling them to book services, pay for them, and give feedback, all in one place.
+
+
+### Key Features
+
+The key features of the EasyWay web application include:
+
+* **Easy service selection:** The end-user can select their preferred service from a list of available options.
+Convenient appointment booking: The application facilitates easy calendar and time slot booking, allowing the user to schedule services at a convenient time.
+* **Seamless payment process:** The end-user can pay for their services securely and conveniently.
+* **Feedback mechanism:** The application enables the end-user to give feedback on the services they have availed, thus ensuring quality control.
+* **One-stop-shop:** The application serves as a one-stop-shop, catering to all the utility needs of the end-user.
 
 ***
 
@@ -19,9 +32,9 @@ The “EasyWay" web application aims to aggregate utility services such as beaut
     <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/vidishavijaysawant.jpg" width="250"><br />Vidisha Vijay Sawant (<a href="mailto:vs10015n@pace.edu">vs10015n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="300"><br />Femina Maheshbhai Baldha(<a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="250"><br />Shubham Pravin Sawant (<a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a>)</td>
-<td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="250" class="center"><br />Ravi Kumar Dabbada (<a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="350"><br />Femina Maheshbhai Baldha(<a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="270"><br />Shubham Pravin Sawant (<a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a>)</td>
+<td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="230" class="center"><br />Ravi Kumar Dabbada (<a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a>)</td>
   </tr>
 </table>
 
@@ -29,9 +42,50 @@ The “EasyWay" web application aims to aggregate utility services such as beaut
 
 ## Project Design
 
-![](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/MVP.png)
+### Architecture Overview
 
-The front end of EasyWay is implemented using Angular JS. Users should thus be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with GOLang as its server. And the database system we used is MySQL.
+The EasyWay web application is built using a client-server architecture, with the front-end implemented in Angular JS, the backend in Node JS, and the server in GOLang. The database system used is MySQL.
+
+### Front-end Design
+
+![](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/App%20Screenshot.jpg)
+
+The front-end of the EasyWay web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
+
+![Node.js Automated Testing](https://github.com/htmw/EasyWay/actions/workflows/node.js.yml/badge.svg) - [Front-end Smoke Testing](https://github.com/htmw/EasyWay/actions/workflows/node.js.yml)
+
+* **User Interface:** The user interface is designed to be intuitive and user-friendly, with clear and concise layouts and color schemes.
+* **Navigation:** The navigation system is designed to provide easy access to all the features of the application, with clearly labeled menus and icons.
+* **Forms and Input Fields:** The forms and input fields are designed to be easy to use, with clear instructions and error messages.
+Interactive Elements: The interactive elements, such as buttons and links, are designed to provide a responsive and smooth user experience.
+
+### Back-end Design
+
+The back-end of the EasyWay web application is designed using Node JS, a popular framework for building scalable and performant applications. The back-end design includes the following components:
+
+![Go Automated Testing](https://github.com/htmw/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-end Smoke Testing](https://github.com/htmw/EasyWay/actions/workflows/go.yml)
+
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server%20-%20Dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
+<img alt="GOlang" src="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
+</picture>
+
+* **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
+* **Database Access:** The back-end interacts with the MySQL database system to store and retrieve data.
+* **Server:** The server component of the back-end is implemented in GOLang, a high-performance programming language designed for building scalable and efficient applications.
+
+### Deployment
+
+The EasyWay web application is deployed on a cloud platform named Amazon Web Services (AWS). The front-end and back-end components can be deployed separately to ensure scalability and reliability.
+
+![Deployment Status](https://api.netlify.com/api/v1/badges/57f211b7-3340-4374-a825-55fa2f4b2a82/deploy-status) - [Deployed Front-End](https://easywayapp.netlify.app/)
+
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram%20-%20Dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
+<img alt="Deployment" src="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
+</picture>
 
 ***
 
@@ -71,19 +125,20 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ### Final MVP Demo
 
-[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
+[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/MVP%20-%20Demo.mp4">Click here to download mp4 File</a>
+<br>[Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/Integration%20Testing%20On%20MVP.mp4">Click here to download mp4 File</a> 
 
-### Application Manuals
+### Application Manuals 
 
-#### Deployment Manual
+#### Deployment Manual 
 
 [View Deployment Manual](https://github.com/htmw/EasyWay/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
-#### API Documentation
+#### API Documentation 
 
 [View API Documentation](https://github.com/htmw/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
-#### EasyWay Technical Paper
+#### EasyWay Technical Paper 
 
 [View Technical Paper as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
@@ -93,74 +148,82 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ### Presentations (Sprint Reviews)
 
-#### Sprint 5
+#### Sprint 5 
+>Jan 24, 2023 - Feb 07, 2023 
 
-5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) 
+5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
 <br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
 <br />5b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 <br />5c. [View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
-<br />5d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE)
+<br />5d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Demo%203.mp4">Click here to download mp4 File</a>
 
-#### Sprint 6
+#### Sprint 6 
+>Feb 08, 2023 - March 07, 2023 
 
-6. [Watch Deliverable 6 Presentation Video]() 
+6. [Watch Deliverable 6 Presentation Video](https://youtu.be/2h7qNSMhknw) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.mp4">Click here to download mp4 File</a> 
 <br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
 <br />6b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
-<br />6c. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4)
+<br />6c. [View Technical Paper as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+<br />6d. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Demo%204.mp4">Click here to download mp4 File</a>
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Charts and Completed Tasks 
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
-2. [Sprint 6 Burndown Chart and Completed Tasks]()
+2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
 
 ### Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
-2. [Sprint 6 Retrospective]()
+2. [Sprint 6 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
 
-### Team Working Agreement
+### Team Working Agreement 
 
 [Team Working Agreement as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
+
 
 ## CS691 - Fall 2022 Deliverables
 
 
 ### Presentations (Sprint Reviews)
 
-#### Sprint 1
+#### Sprint 1 
+>Sept 07, 2022 - Sept 27, 2022 
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) 
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.mp4">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-#### Sprint 2
+#### Sprint 2 
+>Sept 28, 2022 - Oct 25, 2022 
 
-2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) 
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.mp4">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [MVP Prototype on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) (**TIP** - Use the ▶ on the right top to run the prototype app.) | [Download MVP Prototype as FIG](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
-<br />2d. [Watch Demo 1](https://youtu.be/1CqjNFEanZk)
+<br />2d. [Watch Demo 1](https://youtu.be/1CqjNFEanZk) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%202/Demo%201.mp4">Click here to download mp4 File</a>  
 
-#### Sprint 3
+#### Sprint 3 
+>Oct 26, 2022 - Nov 15, 2022 
 
-3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) 
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.mp4">Click here to download mp4 File</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
-<br />3d. [Watch Demo 2](https://youtu.be/BIs-0xpnIzY)
+<br />3d. [Watch Demo 2](https://youtu.be/BIs-0xpnIzY) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%203/Demo%202.mp4">Click here to download mp4 File</a>  
 
-#### Sprint 4
+#### Sprint 4 
+>Nov 16, 2022 - Dec 14, 2022 
 
-4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=rt1XZrB_5zY) 
+4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=rt1XZrB_5zY) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.mp4">Click here to download mp4 File</a> 
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br />4c. [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
-<br />4d. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
+<br />4c. [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/Integration%20Testing%20On%20MVP.mp4">Click here to download mp4 File</a>
+<br />4d. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/MVP%20-%20Demo.mp4">Click here to download mp4 File</a>
 
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Charts and Completed Tasks 
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%201.png)
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%202.png)
@@ -174,7 +237,6 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 1. [Sprint 3 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Retrospective.pdf)
 1. [Sprint 4 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/Sprint4Retrospective.pdf)
 
-
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
@@ -182,10 +244,10 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ***
 
-### Architecture Diagram
+### Diagrams
 
 [Architectural Design](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Architectural%20Design.png) | [Conceptual Architecture Diagram](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png)| [Control Flow Diagram](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Control%20Flow%20Diagram.png) | [Data Flow Diagram Level 0](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%200.png) | [Data Flow Diagram Level 1](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%201.png) | [Diagram Representing Modular Design](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png) | [Sequence Diagram](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Sequence%20Diagram.png) | [Admin Sequence Diagram](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Admin%20Sequence%20Diagram.png) | [User Sequence Diagram](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/User%20Sequence%20Diagram.png) | [Diagram Representing Modular Design](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png
-) | [Entity Relationship Diagram (ERD)](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Database%20ER%20diagram.png) | [Use Case Diagram](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Use%20Case%20Diagram.png) | [Object Detection - Network Architecture](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Network%20Architecture.png) | [Object Detection - Working of Architecture](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Working%20of%20Architecture.png)
+) | [Entity Relationship Diagram (ERD)](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Database%20ER%20diagram.png) | [Use Case Diagram ](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Use%20Case%20Diagram.png) | [Object Detection - Network Architecture](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Network%20Architecture.png) | [Object Detection - Working of Architecture](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Working%20of%20Architecture.png)
 
 
 ***
@@ -194,6 +256,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 ## Additional Project Artifacts
 
 ### Product Personas
+
 [Persona 1 - Victor Carlos](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Persona%20-%20Victor%20Carlos.pdf)
 <br/>
 [Persona 2 - Angela Mathew](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Angela%20Mathew.pdf)
@@ -206,7 +269,9 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
+
 [View Acceptance Criteria as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
-### Application Test Cases
+### Application Test Cases 
+
 [View Test Cases as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
