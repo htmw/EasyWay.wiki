@@ -178,13 +178,13 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
 2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
-3. [Sprint 7 Burndown Chart and Completed Tasks]()
+3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.png)
 
 ### Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
 2. [Sprint 6 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
-3. [Sprint 7 Retrospective]()
+3. [Sprint 7 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Retrospective.pdf)
 
 ### Team Working Agreement 
 
