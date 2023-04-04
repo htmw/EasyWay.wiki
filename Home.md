@@ -169,10 +169,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 #### Sprint 7
 >March 08, 2023 - April 04, 2023
 
-7. [Watch Deliverable 7 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
-<br />7a. [View Deliverable 7 Presentation Slides as PDF]()
-<br />7b. <a id="raw-url" href="">Download Deliverable 7 Presentation Slides as PowerPoint</a>
-<br />7c. [Watch Demo 5]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+7. [Watch Deliverable 7 Presentation Video](https://youtu.be/ePh7ShsNVYE) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.mp4">Click here to download mp4 File</a> 
+<br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pdf)
+<br />7b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+<br />7c. [Watch Demo 5](https://youtu.be/QrIsH8I9cdo) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Demo%205.mp4">Click here to download mp4 File</a>
 
 ### Sprint Burndown Charts and Completed Tasks 
 
