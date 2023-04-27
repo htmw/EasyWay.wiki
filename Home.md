@@ -4,7 +4,8 @@
 
 ## Project Description
 
-[View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.docx">Download Project Description as Word Document</a>
+[View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.docx">Download Project Description as Word Document</a>
+
 
 ### Project Overview
 
@@ -48,7 +49,7 @@ The EasyWay web application is built using a client-server architecture, with th
 
 ### Front-End Design
 
-![](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/App%20Screenshot.jpg)
+![](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/App%20Screenshot.jpg)
 
 The front-end of the EasyWay web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
 
@@ -66,14 +67,41 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 ![Go Automated Testing](https://github.com/htmw/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-End Continuous Integration](https://github.com/htmw/EasyWay/actions/workflows/go.yml)
 
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server%20-%20Dark.png">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Go%20Server%20-%20Dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
-<img alt="GOlang" src="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
+<img alt="GOLang" src="(https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Go%20Server.png">
 </picture>
 
 * **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
 * **Database Access:** The back-end interacts with the MySQL database system to store and retrieve data.
 * **Server:** The server component of the back-end is implemented in GOLang, a high-performance programming language designed for building scalable and efficient applications.
+
+### Object Detection using Deep Learning
+
+The EasyWay web application has the ability to detect objects in images submitted by users using a state-of-the-art deep learning algorithm for object detection.
+
+#### How Object Detection using Deep Learning Works
+
+Object detection using deep learning typically involves a convolutional neural network (CNN) trained on a large labeled dataset. During training, the network learns to identify object features such as edges and corners.
+
+![](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Working%20of%20Architecture.png)
+
+Once trained, the network can be used to detect objects in new images by predicting bounding boxes and class probabilities for each object. Anchor boxes can be used to increase efficiency by defining boxes of different sizes and shapes.
+
+![](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture.png)
+
+#### Implementation in EasyWay
+
+EasyWay uses a neural network framework optimized for GPU computing to implement object detection using deep learning. The model is trained on a custom dataset of images relevant to the application's utility services and fine-tuned using transfer learning on a large-scale dataset of common objects.
+
+#### Benefits of Object Detection using Deep Learning
+
+Object detection using deep learning offers several benefits for the EasyWay web application, including:
+
+* **Real-time performance:** The algorithm is designed for real-time object detection, making it well-suited for the real-time nature of the EasyWay application.
+* **High accuracy:** Object detection using deep learning is one of the most accurate object detection algorithms available, with state-of-the-art performance on common object detection benchmarks.
+* **Easy to use:** The algorithm is easy to use and integrate into the EasyWay application, thanks to its well-documented implementation in the neural network framework.
+* **Customizability:** The algorithm can be easily fine-tuned on custom datasets to improve its accuracy on specific types of objects.
 
 ### Deployment
 
@@ -82,8 +110,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 ![Deployment Status](https://api.netlify.com/api/v1/badges/57f211b7-3340-4374-a825-55fa2f4b2a82/deploy-status) - [Front-End Continuous Deployment](https://easywayapp.netlify.app/)
 
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram%20-%20Dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Conceptual%20Architecture%20Diagram%20-%20Dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Conceptual%20Architecture%20Diagram.png">
 <img alt="Deployment" src="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
 </picture>
 
@@ -138,73 +166,15 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 #### Deployment Manual 
 
-[View Deployment Manual](https://github.com/htmw/EasyWay/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
+[View Deployment Manual](https://github.com/htmw/EasyWay/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
 #### API Documentation 
 
-[View API Documentation](https://github.com/htmw/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.docx">Download API Documentation as Word Document</a>
+[View API Documentation](https://github.com/htmw/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 #### EasyWay Technical Paper 
 
-[View Technical Paper as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
-
-***
-
-## CS692 - Spring 2023 Deliverables
-
-### Presentations (Sprint Reviews)
-
-#### Sprint 5 
->Jan 24, 2023 - Feb 07, 2023 
-
-5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
-<br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
-<br />5b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
-<br />5c. [View Product Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Product Description as Word Document</a>
-<br />5d. [Watch Demo](https://youtu.be/9WADoxUMzdE) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Demo%203.mp4">Click here to download mp4 File</a>
-
-#### Sprint 6 
->Feb 08, 2023 - March 07, 2023 
-
-6. [Watch Deliverable 6 Presentation Video](https://youtu.be/2h7qNSMhknw) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.mp4">Click here to download mp4 File</a> 
-<br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
-<br />6b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
-<br />6c. [View Technical Paper as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
-<br />6d. [Watch Demo](https://youtu.be/EA9MM0_EQH4) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Demo%204.mp4">Click here to download mp4 File</a>
-
-#### Sprint 7
->March 08, 2023 - April 04, 2023
-
-7. [Watch Deliverable 7 Presentation Video](https://youtu.be/ePh7ShsNVYE) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.mp4">Click here to download mp4 File</a> 
-<br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pdf)
-<br />7b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
-<br />7c. [Watch Demo](https://youtu.be/QrIsH8I9cdo) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Demo%205.mp4">Click here to download mp4 File</a>
-
-#### Sprint 8
->April 05, 2023 - May 02, 2023
-
-8. [Watch Deliverable 8 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
-<br />8a. [View Deliverable 8 Presentation Slides as PDF]()
-<br />8b. <a id="raw-url" href="">Download Deliverable 8 Presentation Slides as PowerPoint</a>
-<br />8c. [Watch Project Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
-
-### Sprint Burndown Charts and Completed Tasks 
-
-1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
-2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
-3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.png)
-4. [Sprint 8 Burndown Chart and Completed Tasks]()
-
-### Retrospectives
-
-1. [Sprint 5 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
-2. [Sprint 6 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
-3. [Sprint 7 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Retrospective.pdf)
-4. [Sprint 8 Retrospective]()
-
-### Team Working Agreement 
-
-[Team Working Agreement as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+[View Technical Paper as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Technical%20Paper/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Technical%20Paper/EasyWay%20Technical%20Paper.pdf">Download Technical Paper as Word Document</a>
 
 ***
 
@@ -258,10 +228,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Retrospectives
 
-1. [Sprint 1 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Retrospective.pdf)
-1. [Sprint 2 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Retrospective.pdf)
-1. [Sprint 3 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Retrospective.pdf)
-1. [Sprint 4 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%204/Sprint4Retrospective.pdf)
+1. [Sprint 1 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%201.pdf)
+1. [Sprint 2 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%202.pdf)
+1. [Sprint 3 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%203.pdf)
+1. [Sprint 4 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%204.pdf)
 
 ### Team Working Agreement
 
@@ -269,6 +239,69 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 
 ***
+
+## CS692 - Spring 2023 Deliverables
+
+### Presentations (Sprint Reviews)
+
+#### Sprint 5 
+>Jan 24, 2023 - Feb 07, 2023 
+
+5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
+<br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
+<br />5b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
+<br />5c. [View Product Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description/Product%20Description.docx">Download Product Description as Word Document</a>
+<br />5d. [Watch Demo](https://youtu.be/9WADoxUMzdE) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Demo%203.mp4">Click here to download mp4 File</a>
+
+#### Sprint 6 
+>Feb 08, 2023 - March 07, 2023 
+
+6. [Watch Deliverable 6 Presentation Video](https://youtu.be/2h7qNSMhknw) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.mp4">Click here to download mp4 File</a> 
+<br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
+<br />6b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br />6c. [View Technical Paper as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+<br />6d. [Watch Demo](https://youtu.be/EA9MM0_EQH4) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Demo%204.mp4">Click here to download mp4 File</a>
+
+#### Sprint 7
+>March 08, 2023 - April 04, 2023
+
+7. [Watch Deliverable 7 Presentation Video](https://youtu.be/ePh7ShsNVYE) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.mp4">Click here to download mp4 File</a> 
+<br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pdf)
+<br />7b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+<br />7c .  [View Project Description as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.docx">Download Project Description as Word Document</a>
+<br />7d. [Watch Demo](https://youtu.be/QrIsH8I9cdo) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Demo%205.mp4">Click here to download mp4 File</a>
+
+#### Sprint 8
+>April 05, 2023 - May 02, 2023
+
+8. [Watch Deliverable 8 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+<br />8a. [View Deliverable 8 Presentation Slides as PDF]()
+<br />8b. <a id="raw-url" href="">Download Deliverable 8 Presentation Slides as PowerPoint</a>
+<br />8c. [Watch Project Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+
+
+### Sprint Burndown Charts and Completed Tasks 
+
+1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
+2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
+3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.png)
+4. [Sprint 8 Burndown Chart and Completed Tasks]()
+
+
+
+### Retrospectives
+
+1. [Sprint 5 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%205.pdf)
+2. [Sprint 6 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%206.pdf)
+3. [Sprint 7 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%207.pdf)
+4. [Sprint 8 Retrospective](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%208.pdf)
+
+### Team Working Agreement 
+
+[Team Working Agreement as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+
+***
+
 
 ### Diagrams
 
@@ -283,21 +316,21 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Product Personas
 
-[Persona 1 - Victor Carlos](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Persona%20-%20Victor%20Carlos.pdf)
+[Persona 1 - Victor Carlos](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Persona%20-%20Victor%20Carlos.pdf)
 <br/>
-[Persona 2 - Angela Mathew](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Angela%20Mathew.pdf)
+[Persona 2 - Angela Mathew](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Personas%20-%20Angela%20Mathew.pdf)
 <br/> 
-[Persona 3 - Prathna De](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Prathna%20De.pdf)
+[Persona 3 - Prathna De](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Personas%20-%20Prathna%20De.pdf)
 
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases 
 
-[View Test Cases as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
+[View Test Cases as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Test%20Cases/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Test%20Cases/Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
