@@ -28,14 +28,14 @@ Convenient appointment booking: The application facilitates easy calendar and ti
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/kshitijsharma.jpg" width="250"><br />Kshitij Sharma (<a href="mailto:kshitij.sharma@pace.edu">kshitij.sharma@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/adityakadarla.jpg" width="250"><br />Aditya Kadarla (<a href="mailto:ak42336n@pace.edu">ak42336n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/vidishavijaysawant.jpg" width="250"><br />Vidisha Vijay Sawant (<a href="mailto:vs10015n@pace.edu">vs10015n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/kshitijsharma.jpg" width="250"><br /><strong>Kshitij Sharma</strong><br /><em>Machine Learning Engineer &amp; Software Developer</em><br /><a href="mailto:kshitij.sharma@pace.edu">kshitij.sharma@pace.edu</a></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/adityakadarla.jpg" width="250"><br /><strong>Aditya Kadarla</strong><br /><em>Scrum Master/Project Manager</em><br /><a href="mailto:ak42336n@pace.edu">ak42336n@pace.edu</a></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/vidishavijaysawant.jpg" width="250"><br /><strong>Vidisha Vijay Sawant</strong><br /><em>Software Developer &amp; Cloud Engineer</em><br /><a href="mailto:vs10015n@pace.edu">vs10015n@pace.edu</a></td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="350"><br />Femina Maheshbhai Baldha(<a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="270"><br />Shubham Pravin Sawant (<a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a>)</td>
-<td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="230" class="center"><br />Ravi Kumar Dabbada (<a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="350"><br /><strong>Femina Maheshbhai Baldha</strong><br /><em>Frontend Developer/Designer</em><br /><a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="270"><br /><strong>Shubham Pravin Sawant</strong><br /><em>Machine Learning Engineer &amp; Software Developer</em><br /><a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="230" class="center"><br /><strong>Ravi Kumar Dabbada</strong><br /><em>Database Administrator</em><br /><a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a></td>
   </tr>
 </table>
 
@@ -69,7 +69,7 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Go%20Server%20-%20Dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
-<img alt="GOLang" src="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Go%20Server.png">
+<img alt="GOLang" src="(https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Go%20Server.png">
 </picture>
 
 * **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
@@ -90,13 +90,11 @@ Object detection using deep learning typically involves a convolutional neural n
 
 Once trained, the network can be used to detect objects in new images by predicting bounding boxes and class probabilities for each object. Anchor boxes can be used to increase efficiency by defining boxes of different sizes and shapes.
 
-
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture-%20Dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture.png">
 <img alt="ObjectDetectionNetworkArchitecture" src="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture.png">
 </picture>
-
 
 #### Implementation in EasyWay
 
@@ -155,7 +153,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original-wordmark.svg" title="Yarn" alt="Yarn" width="120" height="120"/>&nbsp;
-             
+          
 ***
 
 ## EasyWay Final Application Artifacts
@@ -163,8 +161,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 ### Project Demo
 
 [Watch EasyWay Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
-<br>[Watch Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
-<br>[Watch Smoke Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+<br>[Watch Cypress Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+<br>[Watch Cucumber Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
 
 ### MVP Demo
 
@@ -179,7 +177,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 #### API Documentation 
 
-[View API Documentation](https://github.com/htmw/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
+[View API Documentation](https://documenter.getpostman.com/view/23815648/2s93eSZant) | [View API Documentation as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 #### EasyWay Technical Paper 
 
@@ -230,10 +228,11 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Sprint Burndown Charts and Completed Tasks 
 
-1. [Sprint 1 Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%201.png)
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%202.png)
-3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%203.png)
-4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%204.png)
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%201.png)
+
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%202.png)
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%203.png)
+4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%204.png)
 
 ### Retrospectives
 
