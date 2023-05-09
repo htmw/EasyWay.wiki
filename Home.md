@@ -230,11 +230,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Sprint Burndown Charts and Completed Tasks 
 
-1. [Sprint 1 Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%201.png)
-
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%202.png)
-3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%203.png)
-4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%204.png)
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%201.pdf)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%202.pdf)
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%203.pdf)
+4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%204.pdf)
 
 ### Retrospectives
 
@@ -286,16 +285,16 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 8. [Watch Deliverable 8 Presentation Video](https://youtu.be/f47E_o33TrM) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%208/Deliverable%208.mp4">Click here to download mp4 File</a> 
 <br />8a. [View Deliverable 8 Presentation Slides as PDF](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%208/Deliverable%208.pdf)
-<br />8b. <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%208/Deliverable%208.pptx">Download Deliverable 8 Presentation Slides as PowerPoint</a>
+<br />8b. <a id="raw-url" href="">Download Deliverable 8 Presentation Slides as PowerPoint</a>
 <br />8c. [Watch Project Demo](https://youtu.be/BmHpTb_L8KM) | <a id="raw-url" href="https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%208/Demo%206.mp4">Click here to download mp4 File</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks 
 
-1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
-2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
-3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.png)
-4. [Sprint 8 Burndown Chart and Completed Tasks]()
+1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%205.pdf)
+2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%206.pdf)
+3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%207.pdf)
+4. [Sprint 8 Burndown Chart and Completed Tasks](https://github.com/htmw/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%208.pdf)
 
 
 
